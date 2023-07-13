@@ -1,8 +1,10 @@
 # 겹치는 시간 TOP10 계산 프로세스 분리 과정
 
-모이자 단일 서비스의 기능과 역할이 너무 많아졌습니다.
+[MOIZA 서비스](https://github.com/llBackend7/MOIZA)의 기능과 역할이 너무 많아졌습니다.
 
-로그인, 알림 발송, 스케줄링, 계산기능을 하고 있어서 그 중 요청 스레드를 오래 붙잡는 것이 겹치는 시간 계산기능이어서 그 부분을 api로 빼기로 했습니다.
+로그인, 알림 발송, 스케줄링, 계산 기능, 길 찾기 등 많은 일을 하고 있습니다.
+
+그중 요청 스레드를 오래 붙잡는 것이 겹치는 TOP10을 계산하는 기능이어서 그 부분을 [MOIZA-TIME-CALCULATOR](https://github.com/iyk2h/MOIZA-TIME-CALCULATOR/tree/main)로 분리했습니다.
 
 <img width="238" alt="image" src="https://github.com/iyk2h/MOIZA-TIME-CALCULATOR/assets/17765939/5b48f508-d7b5-4814-a46b-bdc7a6f7301d">
 
