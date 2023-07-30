@@ -56,7 +56,18 @@ Moiza 서버에서 계산 서버에게 캐시를 초기화하는 api호출(8090/
 
 ### 바뀐점
 
-사용자가 시간을 입력하는 시점에서 정렬을 진행합니다. 기존, 입력된 시간을 가져와서 TOP10 계산 
+기존,   
+
+입력된 시간을 가져와서 가능 시간 전체 조회해서 TOP10 계산
+
+
+현제,
+
+사용자가 시간을 입력하는 시점에서 LocalDateTime을 키로 하고 Member를 원소로 갖는 ConcurrentHashMap를 사용하여 각 시간대별 회원 정보를 관리.(DateTimeToMembers)
+
+모임(Room)에 해당하는 DateTimeToMembers 객체를 가져오고, 해당 객체의 엔트리들을 회원 수에 따라 정렬한 뒤, 상위 10개를 반환
+
+---
 
 ### DateTimeToMembersService의 주요기능 4가지
 CalculatorService는 dateTimeToMembers에 값을 입력, 삭제, 수정을 하고, 최대로 겹치는 시간대를 계산합니다.
