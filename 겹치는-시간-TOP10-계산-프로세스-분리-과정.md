@@ -67,7 +67,9 @@ Moiza 서버에서 계산 서버에게 캐시를 초기화하는 api호출(8090/
 
 모임(Room)에 해당하는 DateTimeToMembers 객체를 가져오고, 해당 객체의 엔트리들을 회원 수에 따라 정렬한 뒤, 상위 10개를 반환
 
-### 예시
+[코드 및 설명 보기](https://github.com/iyk2h/MOIZA-TIME-CALCULATOR/edit/main/README.md#%EB%AA%A8%EC%9E%84-%EC%B0%B8%EC%97%AC%EC%9E%90-%EA%B0%84-%EA%B2%B9%EC%B9%98%EB%8A%94-%EC%8B%9C%EA%B0%84%EB%8C%80-%EC%8B%9D%EB%B3%84)
+
+### 데이터 흐름 예시
 Room1에 user1, user2 및 user3이 서로 다른 회의 시간으로 예약되어 있는 예제 시나리오에 대해 dateTimeToMembers 및 dateTimeToMembersStorage에 저장된 데이터를 표시하는 테이블.
 
 dateTimeToMembers 데이터
