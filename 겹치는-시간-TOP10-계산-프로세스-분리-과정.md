@@ -61,7 +61,7 @@ Moiza 서버에서 계산 서버에게 캐시를 초기화하는 api호출(8090/
 입력된 시간을 가져와서 가능 시간 전체 조회해서 TOP10 계산
 
 
-현제,
+현재,
 
 사용자가 시간을 입력하는 시점에서 LocalDateTime을 키로 하고 Member를 원소로 갖는 ConcurrentHashMap를 사용하여 각 시간대별 회원 정보를 관리.(DateTimeToMembers)
 
